@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>La glycogènolyse partie 2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<style>
+button{
+  margin-top:20px;
+  padding:10px 24px;
+  font-size:1rem;
+  font-weight:bold;
+  border:none;
+  border-radius:50px;
+  background:#2f6f5e;
+  color:white;
+  cursor:pointer;
+}
+button:hover{
+  background:#25594a;
+}
+
+.score-gauge{
+  width:100%;
+  max-width:400px;
+  margin-top:24px;
+}
+.gauge-track{
+  width:100%;
+  height:10px;
+  background:#e5e0d0;
+  border-radius:50px;
+  overflow:hidden;
+}
+.gauge-fill{
+  height:100%;
+  width:0%;
+  background:#2f6f5e;
+  border-radius:50px;
+  transition:width 0.8s ease;
+}
+.gauge-text{
+  margin-top:8px;
+  text-align:center;
+  font-size:1.2rem;
+  font-weight:bold;
+  font-family:Arial, sans-serif;
+  color:#1c2b23;
+}
+.controls{
+  display:flex;
+  align-items:center;
+  gap:30px;
+  margin-top:00px;
+}
+.stage{
+  position:relative;
+  width:100%;
+  max-width:720px;
+}
+.stage img{
+  width:100%;
+  display:block;
+}
+.blank{
+  position:absolute;
+  left:44.6%;
+  top:0.9%;
+  width:39.8%;
+  height:31px;
+  text-align:center;
+  border:3px dashed black;
+  border-radius:50px;
+  background:transparent;
+  font-size:1.2rem;
+ padding:4px 10px;
+  font-family:'roboto',sans-serif;
+  font-weight: 700;
+}
+.blank::placeholder{
+  color:black;
+  font-style:ITALIC;
+}
+#a2{
+  top:19.75%;
+}
+#a3{
+  top:38.6%;
+}
+#a4{
+  top:57.4%;
+}
+#a5{
+  top:76.25%;
+}
+#a6{
+  top:95.1%;
+}
+#a11{
+  left:23.8%;
+  top:10.3%;
+  width:41.97%;
+  height:25px;
+}
+#a12{
+  left:23.8%;
+  top:29.1%;
+  width:41.97%;
+  height:25px;
+}
+#a13{
+  left:23.8%;
+  top:47.9%;
+  width:41.97%;
+  height:25px;
+}
+#a14{
+  left:23.8%;
+  top:66.75%;
+  width:41.97%;
+  height:25px;
+}
+#a15{
+  left:23.8%;
+  top:85.9%;
+  width:41.97%;
+  height:25px;
+}
+#c1{
+  left: 75.6%;
+  top: 6.9%;
+  width: 20.8%;
+  height: 26px;
+}
+#c2{
+  left: 75.6%;
+  top: 14.5%;
+  width: 20.8%;
+  height: 27px;
+}
+#c3{
+  left: 75.6%;
+  top: 25.6%;
+  width: 20.8%;
+  height: 28px;
+}
+#c4{
+  left: 75.6%;
+  top: 33.5%;
+  width: 20.8%;
+  height: 27px;
+}
+#c5{
+  left: 75.6%;
+  top: 71%;
+  width: 20.8%;
+  height: 27px;
+}
+#c6{
+  left: 75.6%;
+  top: 82.1%;
+  width: 20.8%;
+  height: 27px;
+}
+#c7{
+  left: 75.6%;
+  top: 89.8%;
+  width: 20.8%;
+  height: 27px;
+}
+
+
+</style>
+</head>
+<body>
+<div class="stage">
+  <img src="Remboursement.png" alt="schéma">
+  <input type="text" class="blank" id="a1" data-answer="citrate" placeholder="molécule">
+  <input type="text" class="blank" id="a2" data-answer="isocitrate" placeholder="tape ici">
+  <input type="text" class="blank" id="a3" data-answer="isocitrate" placeholder="tape ici">
+  <input type="text" class="blank" id="a4" data-answer="isocitrate" placeholder="tape ici">
+  <input type="text" class="blank" id="a5" data-answer="isocitrate" placeholder="tape ici">
+  <input type="text" class="blank" id="a6" data-answer="isocitrate" placeholder="tape ici">
+
+  <input type="text" class="blank" id="a11" data-answer="isocitrate" placeholder="tape ici">
+  <input type="text" class="blank" id="a12" data-answer="isocitrate" placeholder="tape ici">
+  <input type="text" class="blank" id="a13" data-answer="isocitrate" placeholder="tape ici">
+  <input type="text" class="blank" id="a14" data-answer="isocitrate" placeholder="tape ici">
+  <input type="text" class="blank" id="a15" data-answer="isocitrate" placeholder="tape ici">
+
+  <input type="text" class="blank" id="c1" data-answer="isocitrate" placeholder="tape ici">
+  <input type="text" class="blank" id="c2" data-answer="isocitrate" placeholder="tape ici">
+  <input type="text" class="blank" id="c3" data-answer="isocitrate" placeholder="tape ici">
+  <input type="text" class="blank" id="c4" data-answer="isocitrate" placeholder="tape ici">
+  <input type="text" class="blank" id="c5" data-answer="isocitrate" placeholder="tape ici">
+  <input type="text" class="blank" id="c6" data-answer="isocitrate" placeholder="tape ici">
+  <input type="text" class="blank" id="c7" data-answer="isocitrate" placeholder="tape ici">
+
+
+
+</div>
+<div class="controls">
+  <button id="checkBtn">Vérifier</button>
+
+  <div class="score-gauge">
+    <div class="gauge-track">
+      <div class="gauge-fill" id="gaugeFill"></div>
+    </div>
+    <div class="gauge-text" id="gaugeText">0%</div>
+  </div>
+</div>
+<script>
+  document.getElementById('checkBtn').addEventListener('click', () => {
+    const inputs = document.querySelectorAll('.blank');
+    let correctCount = 0;
+
+    inputs.forEach(input => {
+      const given = input.value.trim().toLowerCase();
+      const answer = input.dataset.answer.toLowerCase();
+      const isCorrect = given === answer;
+      input.style.borderColor = isCorrect ? 'green' : 'red';
+      if(isCorrect) correctCount++;
+    });
+
+    const percent = Math.round((correctCount / inputs.length) * 100);
+    const gaugeFill = document.getElementById('gaugeFill');
+    const gaugeText = document.getElementById('gaugeText');
+
+    gaugeFill.style.width = percent + '%';
+    gaugeText.textContent = percent + '%';
+
+  });
+</script>
+</body>
+</html>
