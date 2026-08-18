@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-<title>La glycogènolyse partie 2</title>
+<title>La glycolyse partie 2</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
@@ -170,39 +170,50 @@ button:hover{
   width: 20.8%;
   height: 27px;
 }
-
+#resetBtn{
+  margin-top:20px;
+  padding:10px 24px;
+  font-size:1rem;
+  font-weight:bold;
+  border:none;
+  border-radius:50px;
+  background:#2f6f5e;
+  color:white;
+  cursor:pointer;
+}
 
 </style>
 </head>
 <body>
 <div class="stage">
   <img src="Remboursement.png" alt="schéma">
-  <input type="text" class="blank" id="a1" data-answer="citrate" placeholder="molécule">
-  <input type="text" class="blank" id="a2" data-answer="isocitrate" placeholder="tape ici">
-  <input type="text" class="blank" id="a3" data-answer="isocitrate" placeholder="tape ici">
-  <input type="text" class="blank" id="a4" data-answer="isocitrate" placeholder="tape ici">
-  <input type="text" class="blank" id="a5" data-answer="isocitrate" placeholder="tape ici">
-  <input type="text" class="blank" id="a6" data-answer="isocitrate" placeholder="tape ici">
+  <input type="text" class="blank" id="a1" data-answer="glycéraldéhyde-3-phosphate/glycéraldéhyde-3-P/glyceraldehyde-3-phosphate/glyceraldehyde-3-P/glycéraldéhyde 3 phosphate/glycéraldéhyde 3 P/glycéraldéhyde 3-phosphate/glycéraldéhyde 3-P/glyceraldehyde 3 phosphate/glyceraldehyde 3 P/glyceraldehyde 3-phosphate/glyceraldehyde 3-P" placeholder="molécule">
+  <input type="text" class="blank" id="a2" data-answer="1,3-bisphosphoglycerate/1,3-bisphosphoglycérate/1,3 bisphosphoglycerate/1,3 bisphosphoglycérate/1,3-bisphospho-glycerate/1,3-bisphospho-glycérate" placeholder="tape ici">
+  <input type="text" class="blank" id="a3" data-answer="3-phosphoglycérate/3 phosphoglycérate/3-phosphoglycerate/3 phosphoglycerate" placeholder="tape ici">
+  <input type="text" class="blank" id="a4" data-answer="2-phosphoglycérate/2 phosphoglycérate/2-phosphoglycerate/2 phosphoglycerate" placeholder="tape ici">
+  <input type="text" class="blank" id="a5" data-answer="phosphoenol pyruvate/phosphoénol pyruvate/phosphoenolpyruvate/phosphoénolpyruvate" placeholder="tape ici">
+  <input type="text" class="blank" id="a6" data-answer="pyruvate" placeholder="tape ici">
 
-  <input type="text" class="blank" id="a11" data-answer="isocitrate" placeholder="tape ici">
-  <input type="text" class="blank" id="a12" data-answer="isocitrate" placeholder="tape ici">
-  <input type="text" class="blank" id="a13" data-answer="isocitrate" placeholder="tape ici">
-  <input type="text" class="blank" id="a14" data-answer="isocitrate" placeholder="tape ici">
-  <input type="text" class="blank" id="a15" data-answer="isocitrate" placeholder="tape ici">
+  <input type="text" class="blank" id="a11" data-answer="glycéraldéhyde-3-phosphate déshydrogénase/glycéraldéhyde-3-P déshydrogénase/glyceraldehyde-3-phosphate déshydrogénase/glyceraldehyde-3-P déshydrogénase/glycéraldéhyde 3 phosphate deshydrogenase/glycéraldéhyde 3 P deshydrogenase/glycéraldéhyde 3-phosphate deshydrogenase/glycéraldéhyde 3-P déshydrogénase/glyceraldehyde 3 phosphate deshydrogenase/glyceraldehyde 3 P deshydrogenase/glyceraldehyde 3-phosphate deshydrogenase/glyceraldehyde 3-P deshydrogenase" placeholder="tape ici">
+  <input type="text" class="blank" id="a12" data-answer="phosphoglycérate kinase/phosphoglycerate kinase/phosphoglycérate-kinase/phosphoglycerate-kinase" placeholder="tape ici">
+  <input type="text" class="blank" id="a13" data-answer="phosphoglycérate mutase/phosphoglycerate mutase/phosphoglycérate-mutase/phosphoglycerate-mutase" placeholder="tape ici">
+  <input type="text" class="blank" id="a14" data-answer="enolase/énolase" placeholder="tape ici">
+  <input type="text" class="blank" id="a15" data-answer="pyruvate kinase/pyruvate-kinase" placeholder="tape ici">
 
-  <input type="text" class="blank" id="c1" data-answer="isocitrate" placeholder="tape ici">
-  <input type="text" class="blank" id="c2" data-answer="isocitrate" placeholder="tape ici">
-  <input type="text" class="blank" id="c3" data-answer="isocitrate" placeholder="tape ici">
-  <input type="text" class="blank" id="c4" data-answer="isocitrate" placeholder="tape ici">
-  <input type="text" class="blank" id="c5" data-answer="isocitrate" placeholder="tape ici">
-  <input type="text" class="blank" id="c6" data-answer="isocitrate" placeholder="tape ici">
-  <input type="text" class="blank" id="c7" data-answer="isocitrate" placeholder="tape ici">
+  <input type="text" class="blank" id="c1" data-answer="nad+" placeholder="tape ici">
+  <input type="text" class="blank" id="c2" data-answer="nadh,h+/nad(h)h+/nadh+h+" placeholder="tape ici">
+  <input type="text" class="blank" id="c3" data-answer="adp/adp+pi/adp + pi/" placeholder="tape ici">
+  <input type="text" class="blank" id="c4" data-answer="atp" placeholder="tape ici">
+  <input type="text" class="blank" id="c5" data-answer="h2o/H2O" placeholder="tape ici">
+  <input type="text" class="blank" id="c6" data-answer="adp/adp+h+" placeholder="tape ici">
+  <input type="text" class="blank" id="c7" data-answer="atp" placeholder="tape ici">
 
 
 
 </div>
 <div class="controls">
   <button id="checkBtn">Vérifier</button>
+  <button id="resetBtn">Recommencer</button>
 
   <div class="score-gauge">
     <div class="gauge-track">
@@ -218,10 +229,19 @@ button:hover{
 
     inputs.forEach(input => {
       const given = input.value.trim().toLowerCase();
-      const answer = input.dataset.answer.toLowerCase();
-      const isCorrect = given === answer;
-      input.style.borderColor = isCorrect ? 'green' : 'red';
-      if(isCorrect) correctCount++;
+      const accepted = input.dataset.answer.toLowerCase().split('/').map(s => s.trim());
+      const isCorrect = accepted.includes(given);
+
+      if(isCorrect){
+        input.style.borderColor = 'green';
+        input.style.background = 'transparent';
+        input.style.color = 'white';
+        correctCount++;
+      } else {
+        input.style.borderColor = 'red';
+        input.style.background = '#b3452f';
+        input.style.color = 'white';
+      }
     });
 
     const percent = Math.round((correctCount / inputs.length) * 100);
@@ -230,8 +250,22 @@ button:hover{
 
     gaugeFill.style.width = percent + '%';
     gaugeText.textContent = percent + '%';
-
   });
+document.getElementById('resetBtn').addEventListener('click', () => {
+  const inputs = document.querySelectorAll('.blank');
+
+  inputs.forEach(input => {
+    input.value = '';
+    input.style.borderColor = '';
+    input.style.background = '';
+    input.style.color = '';
+  });
+
+  const gaugeFill = document.getElementById('gaugeFill');
+  const gaugeText = document.getElementById('gaugeText');
+  gaugeFill.style.width = '0%';
+  gaugeText.textContent = '0%';
+});
 </script>
 </body>
 </html>
